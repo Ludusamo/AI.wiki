@@ -1,4 +1,4 @@
-Welcome to the AI wiki!
+#Welcome to the Ludusamo's Artificial Intelligence wiki!
 
 This is Brendan Horng's personal programming journey through exploration of Artificial Intelligence topics.
 
